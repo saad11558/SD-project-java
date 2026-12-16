@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DriveEase – Driving School Management System
 
 **Project ID:** 79  
@@ -120,3 +121,6 @@ cd backend
 mvn test
 ```
 Tests run against an in-memory H2 database in MySQL compatibility mode and verify JWT login, role-based access control, learner registration, and instructor double-booking conflict prevention.
+=======
+# SD-project-java
+>>>>>>> e20684e54249c113da2dd8524e1d624d21933343
